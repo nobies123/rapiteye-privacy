@@ -30,4 +30,4 @@ Access to RapITEye is restricted to authorized users only.
 
 ## Contact
 For privacy questions, contact:
-support@rapiteye.ca
+rapiteye@gmail.com
